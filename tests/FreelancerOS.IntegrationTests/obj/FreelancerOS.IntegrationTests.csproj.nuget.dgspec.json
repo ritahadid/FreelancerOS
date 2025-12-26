@@ -1,0 +1,386 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\tests\\FreelancerOS.IntegrationTests\\FreelancerOS.IntegrationTests.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\src\\FreelancerOS.Api\\FreelancerOS.Api.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\src\\FreelancerOS.Api\\FreelancerOS.Api.csproj",
+        "projectName": "FreelancerOS.Api",
+        "projectPath": "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\src\\FreelancerOS.Api\\FreelancerOS.Api.csproj",
+        "packagesPath": "C:\\Users\\rihab\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\src\\FreelancerOS.Api\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\rihab\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\src\\FreelancerOS.Application\\FreelancerOS.Application.csproj": {
+                "projectPath": "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\src\\FreelancerOS.Application\\FreelancerOS.Application.csproj"
+              },
+              "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\src\\FreelancerOS.Infrastructure\\FreelancerOS.Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\src\\FreelancerOS.Infrastructure\\FreelancerOS.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[8.0.22, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.6.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.416/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\src\\FreelancerOS.Application\\FreelancerOS.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\src\\FreelancerOS.Application\\FreelancerOS.Application.csproj",
+        "projectName": "FreelancerOS.Application",
+        "projectPath": "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\src\\FreelancerOS.Application\\FreelancerOS.Application.csproj",
+        "packagesPath": "C:\\Users\\rihab\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\src\\FreelancerOS.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\rihab\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\src\\FreelancerOS.Domain\\FreelancerOS.Domain.csproj": {
+                "projectPath": "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\src\\FreelancerOS.Domain\\FreelancerOS.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.416/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\src\\FreelancerOS.Domain\\FreelancerOS.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\src\\FreelancerOS.Domain\\FreelancerOS.Domain.csproj",
+        "projectName": "FreelancerOS.Domain",
+        "projectPath": "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\src\\FreelancerOS.Domain\\FreelancerOS.Domain.csproj",
+        "packagesPath": "C:\\Users\\rihab\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\src\\FreelancerOS.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\rihab\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.416/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\src\\FreelancerOS.Infrastructure\\FreelancerOS.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\src\\FreelancerOS.Infrastructure\\FreelancerOS.Infrastructure.csproj",
+        "projectName": "FreelancerOS.Infrastructure",
+        "projectPath": "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\src\\FreelancerOS.Infrastructure\\FreelancerOS.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\rihab\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\src\\FreelancerOS.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\rihab\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\src\\FreelancerOS.Application\\FreelancerOS.Application.csproj": {
+                "projectPath": "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\src\\FreelancerOS.Application\\FreelancerOS.Application.csproj"
+              },
+              "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\src\\FreelancerOS.Domain\\FreelancerOS.Domain.csproj": {
+                "projectPath": "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\src\\FreelancerOS.Domain\\FreelancerOS.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.416/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\tests\\FreelancerOS.IntegrationTests\\FreelancerOS.IntegrationTests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\tests\\FreelancerOS.IntegrationTests\\FreelancerOS.IntegrationTests.csproj",
+        "projectName": "FreelancerOS.IntegrationTests",
+        "projectPath": "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\tests\\FreelancerOS.IntegrationTests\\FreelancerOS.IntegrationTests.csproj",
+        "packagesPath": "C:\\Users\\rihab\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\tests\\FreelancerOS.IntegrationTests\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\rihab\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\src\\FreelancerOS.Api\\FreelancerOS.Api.csproj": {
+                "projectPath": "C:\\Users\\rihab\\Documents\\My-Portfolio-Projects\\FreelancerOS\\src\\FreelancerOS.Api\\FreelancerOS.Api.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[17.8.0, )"
+            },
+            "coverlet.collector": {
+              "target": "Package",
+              "version": "[6.0.0, )"
+            },
+            "xunit": {
+              "target": "Package",
+              "version": "[2.5.3, )"
+            },
+            "xunit.runner.visualstudio": {
+              "target": "Package",
+              "version": "[2.5.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.416/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

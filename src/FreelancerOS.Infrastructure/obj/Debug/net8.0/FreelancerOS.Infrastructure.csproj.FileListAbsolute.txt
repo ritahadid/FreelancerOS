@@ -1,0 +1,17 @@
+C:\Users\rihab\Documents\My-Portfolio-Projects\FreelancerOS\src\FreelancerOS.Infrastructure\bin\Debug\net8.0\FreelancerOS.Infrastructure.deps.json
+C:\Users\rihab\Documents\My-Portfolio-Projects\FreelancerOS\src\FreelancerOS.Infrastructure\bin\Debug\net8.0\FreelancerOS.Infrastructure.dll
+C:\Users\rihab\Documents\My-Portfolio-Projects\FreelancerOS\src\FreelancerOS.Infrastructure\bin\Debug\net8.0\FreelancerOS.Infrastructure.pdb
+C:\Users\rihab\Documents\My-Portfolio-Projects\FreelancerOS\src\FreelancerOS.Infrastructure\bin\Debug\net8.0\FreelancerOS.Application.dll
+C:\Users\rihab\Documents\My-Portfolio-Projects\FreelancerOS\src\FreelancerOS.Infrastructure\bin\Debug\net8.0\FreelancerOS.Domain.dll
+C:\Users\rihab\Documents\My-Portfolio-Projects\FreelancerOS\src\FreelancerOS.Infrastructure\bin\Debug\net8.0\FreelancerOS.Application.pdb
+C:\Users\rihab\Documents\My-Portfolio-Projects\FreelancerOS\src\FreelancerOS.Infrastructure\bin\Debug\net8.0\FreelancerOS.Domain.pdb
+C:\Users\rihab\Documents\My-Portfolio-Projects\FreelancerOS\src\FreelancerOS.Infrastructure\obj\Debug\net8.0\FreelancerOS.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\rihab\Documents\My-Portfolio-Projects\FreelancerOS\src\FreelancerOS.Infrastructure\obj\Debug\net8.0\FreelancerOS.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rihab\Documents\My-Portfolio-Projects\FreelancerOS\src\FreelancerOS.Infrastructure\obj\Debug\net8.0\FreelancerOS.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\rihab\Documents\My-Portfolio-Projects\FreelancerOS\src\FreelancerOS.Infrastructure\obj\Debug\net8.0\FreelancerOS.Infrastructure.AssemblyInfo.cs
+C:\Users\rihab\Documents\My-Portfolio-Projects\FreelancerOS\src\FreelancerOS.Infrastructure\obj\Debug\net8.0\FreelancerOS.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\rihab\Documents\My-Portfolio-Projects\FreelancerOS\src\FreelancerOS.Infrastructure\obj\Debug\net8.0\Freelanc.B56A1969.Up2Date
+C:\Users\rihab\Documents\My-Portfolio-Projects\FreelancerOS\src\FreelancerOS.Infrastructure\obj\Debug\net8.0\FreelancerOS.Infrastructure.dll
+C:\Users\rihab\Documents\My-Portfolio-Projects\FreelancerOS\src\FreelancerOS.Infrastructure\obj\Debug\net8.0\refint\FreelancerOS.Infrastructure.dll
+C:\Users\rihab\Documents\My-Portfolio-Projects\FreelancerOS\src\FreelancerOS.Infrastructure\obj\Debug\net8.0\FreelancerOS.Infrastructure.pdb
+C:\Users\rihab\Documents\My-Portfolio-Projects\FreelancerOS\src\FreelancerOS.Infrastructure\obj\Debug\net8.0\ref\FreelancerOS.Infrastructure.dll

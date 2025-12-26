@@ -1,0 +1,11 @@
+C:\Users\rihab\Documents\My-Portfolio-Projects\FreelancerOS\src\FreelancerOS.Domain\bin\Debug\net8.0\FreelancerOS.Domain.deps.json
+C:\Users\rihab\Documents\My-Portfolio-Projects\FreelancerOS\src\FreelancerOS.Domain\bin\Debug\net8.0\FreelancerOS.Domain.dll
+C:\Users\rihab\Documents\My-Portfolio-Projects\FreelancerOS\src\FreelancerOS.Domain\bin\Debug\net8.0\FreelancerOS.Domain.pdb
+C:\Users\rihab\Documents\My-Portfolio-Projects\FreelancerOS\src\FreelancerOS.Domain\obj\Debug\net8.0\FreelancerOS.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rihab\Documents\My-Portfolio-Projects\FreelancerOS\src\FreelancerOS.Domain\obj\Debug\net8.0\FreelancerOS.Domain.AssemblyInfoInputs.cache
+C:\Users\rihab\Documents\My-Portfolio-Projects\FreelancerOS\src\FreelancerOS.Domain\obj\Debug\net8.0\FreelancerOS.Domain.AssemblyInfo.cs
+C:\Users\rihab\Documents\My-Portfolio-Projects\FreelancerOS\src\FreelancerOS.Domain\obj\Debug\net8.0\FreelancerOS.Domain.csproj.CoreCompileInputs.cache
+C:\Users\rihab\Documents\My-Portfolio-Projects\FreelancerOS\src\FreelancerOS.Domain\obj\Debug\net8.0\FreelancerOS.Domain.dll
+C:\Users\rihab\Documents\My-Portfolio-Projects\FreelancerOS\src\FreelancerOS.Domain\obj\Debug\net8.0\refint\FreelancerOS.Domain.dll
+C:\Users\rihab\Documents\My-Portfolio-Projects\FreelancerOS\src\FreelancerOS.Domain\obj\Debug\net8.0\FreelancerOS.Domain.pdb
+C:\Users\rihab\Documents\My-Portfolio-Projects\FreelancerOS\src\FreelancerOS.Domain\obj\Debug\net8.0\ref\FreelancerOS.Domain.dll

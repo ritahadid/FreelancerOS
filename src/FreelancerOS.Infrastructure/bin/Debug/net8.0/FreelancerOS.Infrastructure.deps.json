@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "FreelancerOS.Infrastructure/1.0.0": {
+        "dependencies": {
+          "FreelancerOS.Application": "1.0.0",
+          "FreelancerOS.Domain": "1.0.0"
+        },
+        "runtime": {
+          "FreelancerOS.Infrastructure.dll": {}
+        }
+      },
+      "FreelancerOS.Application/1.0.0": {
+        "dependencies": {
+          "FreelancerOS.Domain": "1.0.0"
+        },
+        "runtime": {
+          "FreelancerOS.Application.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "FreelancerOS.Domain/1.0.0": {
+        "runtime": {
+          "FreelancerOS.Domain.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FreelancerOS.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "FreelancerOS.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "FreelancerOS.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
